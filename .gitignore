@@ -1,0 +1,10 @@
+.gradle/
+build/
+local.properties
+.idea/
+*.iml
+*.apk
+captures/
+# Save game pribadi jangan pernah di-commit
+user1
+user1_edited
