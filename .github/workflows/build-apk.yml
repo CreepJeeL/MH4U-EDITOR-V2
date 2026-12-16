@@ -1,0 +1,52 @@
+
+name: Build APK
+on:
+  workflow_dispatch:
+  push:
+    branches: [main, master]
+  pull_request:
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Cek struktur proyek
+        run: |
+          missing=""
+          for f in settings.gradle.kts build.gradle.kts app/build.gradle.kts app/src/main/AndroidManifest.xml; do
+            [ -f "$f" ] || missing="$missing $f"
+          done
+          if [ -n "$missing" ]; then
+            root=$(ls -A | grep -v '^\.git$' | tr '\n' ' ')
+            echo "::error title=Struktur repositori salah::Berkas tidak ditemukan:$missing. Isi root repo sekarang: $root."
+            exit 1
+          fi
+          echo "Struktur proyek OK"
+
+      - uses: actions/setup-java@v5
+        with:
+          distribution: temurin
+          java-version: 17
+
+      - uses: gradle/actions/setup-gradle@v4
+        with:
+          gradle-version: 8.9
+
+      - name: Unit test lalu build APK debug
+        run: gradle testDebugUnitTest assembleDebug --stacktrace --console=plain
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: mh4u-editor-debug-apk
+          path: app/build/outputs/apk/debug/*.apk
+          if-no-files-found: error
+
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: unit-test-report
+          path: app/build/reports/tests
+          if-no-files-found: ignore
