@@ -95,6 +95,9 @@ public final class CoreSelfTest {
         eq("nama senjata", "Iron Sword", n.equipName(7, 1));
         eq("nama legs 436", "Hunter's Greaves", n.equipName(4, 436));
         eq("nama talisman", "Pawn Talisman", n.equipName(6, 1));
+        eq("waist ID 1", "Derring Belt", n.equipName(3, 1));
+        eq("waist ID 164", "Garuga Coat", n.equipName(3, 164));
+        eq("waist ID 175", "Velociprey Tassets", n.equipName(3, 175));
         check("relic terdeteksi", NameTables.isRelicName("Rough Edge (green)") && !NameTables.isRelicName("Iron Sword"));
         eq("gq bias senjata", 6, n.gqWeaponBias.length);
         eq("gq bias seri", 18, n.gqArmorSeriesBias.length);
@@ -460,7 +463,7 @@ public final class CoreSelfTest {
         // data nyata mh4edit memang berisi placeholder di tabel armor dan item
         int total = 0;
         for (int t = 1; t <= 20; t++) for (String name : n.equipNames(t)) if (NameTables.isPlaceholderName(name)) total++;
-        eq("jumlah placeholder pada tabel equipment", 190, total);
+        eq("jumlah placeholder pada tabel equipment", 186, total);
         eq("placeholder pertama tabel Legs", 404, firstPlaceholder(n.equipNames(4)));
         eq("placeholder pertama tabel item", 84, firstPlaceholder(n.items));
 
