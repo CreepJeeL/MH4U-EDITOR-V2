@@ -1,4 +1,15 @@
 (None)
+Derring Belt
+Derring Faulds S
+Derring Coat S
+Leather Belt
+Leather Faulds S
+Leather Coat S
+Chainmail Belt
+Chainmail Faulds S
+Chainmail Coat S
+Hunter's Faulds
+Hunter's Coat
 Hunter's Faulds S
 Hunter's Coat S
 Hunter's Faulds
@@ -941,13 +952,5 @@ Death Stench Bowels
 Death Stench Belly
 Damascus Coil
 Damascus Coat
-DUMMY
-DUMMY
-Gigginox Greaves
-Gigginox Leggings
-Death Stench Heel
-Death Stench March
-Damascus Greaves
-Damascus Leggings
 DUMMY
 DUMMY
