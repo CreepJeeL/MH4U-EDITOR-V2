@@ -951,6 +951,3 @@ Gigginox Coat
 Death Stench Bowels
 Death Stench Belly
 Damascus Coil
-Damascus Coat
-DUMMY
-DUMMY
