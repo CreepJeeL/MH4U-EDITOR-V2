@@ -1,0 +1,6 @@
+InsectGlaive/ChargeBlade
+GreatSword
+SnS/DB
+Lance
+Hammer
+Bowgun

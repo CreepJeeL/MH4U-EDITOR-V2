@@ -1,0 +1,290 @@
+(None)
+Antidote Jewel 1
+Antidote Jewel 2
+Paralysis Jwl 1
+Paralysis Jwl 2
+Pep Jewel 1
+Pep Jewel 2
+Steadfast Jwl 1
+Standfast Jwl 1
+Tracker Jewel 1
+Trekker Jewel 1
+Ninja Jewel 1
+Vitality Jewel 1
+Recovery Jewel 1
+Recovery Jewel 2
+Razor Jewel 1
+Razor Jewel 3
+Handicraft Jwl 2
+Handicraft Jwl 3
+Artisan Jewel 3
+Fencer Jewel 1
+Fencer Jewel 3
+Expert Jewel 1
+Expert Jewel 2
+Expert Jewel 3
+Grinder Jewel 1
+Ironwall Jewel 1
+Ironwall Jewel 2
+Shield Jewel 1
+Shield Jewel 2
+Quickload Jwl 1
+Quickload Jwl 2
+Absorber Jewel 1
+Absorber Jewel 3
+Forceshot Jwl 1
+Forceshot Jwl 3
+Pierce Jewel 1
+Pierce Jewel 3
+Pellet Jewel 1
+Pellet Jewel 3
+ShotPlus Jewel 1
+ShotPlus Jewel 2
+PiercePlus Jwl 1
+PelletPlus Jwl 1
+CragPlus Jewel 1
+ClustPlus Jwl 1
+SlicePlus Jwl 1
+BlastPlus Jwl 1
+Disabler Jewel 1
+Disabler Jewel 2
+Element Jewel 1
+Element Jewel 3
+Bombardier Jwl 1
+Hungerless Jwl 1
+Metabolism Jwl 1
+Attack Jewel 1
+Attack Jewel 2
+Attack Jewel 3
+Defense Jewel 1
+Defense Jewel 2
+Defense Jewel 3
+Protection Jwl 1
+Asylum Jewel 1
+Earplug Jewel 1
+Earplug Jewel 3
+Alarm Jewel 1
+Friendship Jwl 1
+Friendship Jwl 2
+Transportr Jwl 1
+Fire Res Jewel 1
+Nul-Fire Jewel 1
+Water Res Jwl 1
+Nul-Water Jwl 1
+Ice Res Jewel 1
+Nul-Ice Jewel 1
+ThunderRes Jwl 1
+Nul-Thundr Jwl 1
+Dragon Res Jwl 1
+Nul-Dragon Jwl 1
+Heat Res Jewel 1
+Cold Res Jewel 1
+Wind Res Jewel 1
+Wind Res Jewel 2
+Gathering Jwl 1
+Spree Jewel 1
+Blessing Jewel 1
+Fate Jewel 1
+Fate Jewel 3
+Psychic Jewel 1
+Medicine Jewel 1
+Medicine Jewel 2
+Professor Jwl 1
+Factory Jewel 1
+Evasion Jewel 1
+Evasion Jewel 2
+Potential Jwl 1
+Potential Jwl 2
+Enduring Jewel 1
+Sprinter Jewel 1
+Sprinter Jewel 3
+Capacity Jewel 2
+Capacity Jewel 3
+Laden Jewel 3
+Sniper Jewel 1
+Gobbler Jewel 1
+Gobbler Jewel 3
+Carver Jewel 1
+Carver Jewel 3
+Footing Jewel 1
+Tectonic Jewel 1
+Jumping Jewel 1
+Jumping Jewel 2
+Draw Jewel 1
+Draw Jewel 2
+Trapmaster Jwl 1
+Physique Jewel 1
+Physique Jewel 2
+Capture Jewel 1
+Capture Jewel 3
+Perception Jwl 1
+Charger Jewel 1
+Charger Jewel 3
+Gambit Jewel 1
+Gambit Jewel 3
+Resistor Jewel 1
+Resistor Jewel 3
+Release Jewel 2
+Catalyst Jewel 3
+TrueCatalystJwl 3
+Fortitude Jwl 1
+Fortitude Jwl 2
+Salvo Jewel 1
+Salvo Jewel 3
+Torchlight Jwl 1 
+Def Lock Jewel 1
+Blaze Jewel 1
+Blaze Jewel 2
+Stream Jewel 1
+Stream Jewel 2
+Bolt Jewel 1
+Bolt Jewel 2
+Frost Jewel 1
+Frost Jewel 2
+Dragon Jewel 1
+Dragon Jewel 2
+Tenderizer Jwl 1
+Tenderizer Jwl 3
+Destroyer Jwl 1
+Destroyer Jwl 3
+Throttle Jewel 1
+Throttle Jewel 2
+KO Jewel 1
+KO Jewel 2
+Drain Jewel 1
+Drain Jewel 2
+Sonorous Jewel 1
+Artillery Jwl 1
+Sheath Jewel 1
+Sheath Jewel 2
+Refresh Jewel 1
+Refresh Jewel 2
+Ranger Jewel 1
+Paracoat Jewel 1
+Paracoat Jewel 2
+Sleepcoat Jwl 1
+Poisoncoat Jwl 1
+Powercoat Jwl 1
+Powercoat Jwl 2
+Rangecoat Jwl 1
+Blastcoat Jwl 1
+Draincoat Jwl 1
+Guts Jewel 1
+Guts Jewel 2
+Meateater Jwl 1
+Meatlover Jwl 1
+Honeybee Jewel 1
+Queenbee Jewel 1
+Biology Jewel 1
+Microbio Jewel 1
+Spirit Jewel 1
+Spirit Jewel 2
+Flawless Jewel 1
+Flawless Jewel 2
+Steady Jewel 1
+Steady Jewel 3
+Player Jewel 1
+Morale Jewel 1
+Leader Jewel 1
+Leader Jewel 2
+Charmer Jewel 1
+Honed Jwl 1
+Honed Jwl 2
+Honed Jwl 3
+True Honed Jwl 3
+Calm Jwl 1
+Calm Jwl 2
+Calm Jwl 3
+True Calm Jwl 3
+Hale Jwl 1
+Hale Jwl 2
+Hale Jwl 3
+True Hale Jwl 3
+Ire Jwl 1
+Ire Jwl 2
+Ire Jwl 3
+True Ire Jwl 3
+Nimble Jwl 1
+True Nimble Jwl 1
+Nimble Jwl 2
+Nimble Jwl 3
+True Nimble Jwl 3
+Hardy Jwl 1
+True Hardy Jwl 1
+Hardy Jwl 2
+Hardy Jwl 3
+True Hardy Jwl 3
+Withdrawn Jwl 1
+Withdrawn Jwl 3
+Impactful Jwl 1
+Impactful Jwl 3
+Intense Jwl 2
+Intense Jwl 3
+Aegis Jwl 2
+Aegis Jwl 3
+Tactful Jwl 2
+Tactful Jwl 3
+Broad Jwl 2
+Broad Jwl 3
+Trove Jwl 1
+True Trove Jwl 1
+Trove Jwl 2
+True Trove Jwl 2
+Trove Jwl 3
+Avid Jwl 1
+True Avid Jwl 1
+Avid Jwl 2
+True Avid Jwl 2
+Avid Jwl 3
+CritElementJwl 1
+CritElementJwl 2
+Crit Status Jwl 1
+Crit Status Jwl 2
+Precise Jewel 1
+Precise Jewel 2
+Fungiform Jewel 1
+Satiated Jewel 1
+Staunch Jewel 1
+Clean Jewel 1
+Rodeo Jewel 1
+Sane Jewel 1
+Sane Jewel 3
+Cutting Jwl 1
+Cutting Jwl 2
+Cutting Jwl 3
+TrueCuttingJwl 3
+Arcane Jwl 1
+Arcane Jwl 2
+Arcane Jwl 3
+True Arcane Jwl 3
+Brawn Jwl 1
+Brawn Jwl 2
+Brawn Jwl 3
+True Brawn Jwl 3
+Supplicant Jwl 1
+Supplicant Jwl 2
+Supplicant Jwl 3
+Furtive Jwl 1
+Furtive Jwl 2
+Furtive Jwl 3
+TrueFurtiveJwl 3
+True Honed Jwl 2
+UltimateHonedJwl3
+True Calm Jwl 2
+UltimateCalmJwl 3
+True Hale Jwl 2
+UltimateHaleJwl 3
+True Ire Jwl 2
+UltimateIreJwl 3
+Withdrawn Jwl 2
+TrueWithdrawnJwl3
+Impactful Jwl 2
+TrueImpactfulJwl3
+TrueIntenseJwl 2
+TrueIntenseJwl 3
+True Aegis Jwl 2
+True Aegis Jwl 3
+TrueTactfulJwl 2
+TrueTactfulJwl 3
+True Broad Jwl 2
+True Broad Jwl 3
